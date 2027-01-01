@@ -5,6 +5,12 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Proposta não contratada de experiência digital para concessionária, apresentada como projeto conceito da Henralme."><title>Wagner Motors — Proposta não contratada</title>
+    <script>
+      // No GitHub Pages, normalize a URL que termina em index.html antes de iniciar o React Router.
+      if (location.hostname === 'ferreirinha-jao.github.io' && location.pathname.endsWith('/projetos/wagner-motors/index.html')) {
+        history.replaceState(null, '', location.pathname.slice(0, -'index.html'.length) + location.search + location.hash);
+      }
+    </script>
     <script defer src="./assets/index-BViEW2ZC.js"></script>
     <link rel="stylesheet" href="./assets/index-CFuW3wyO.css">
   <style>@media(max-width:600px){[data-henralme-contact]{max-width:calc(100% - 24px);white-space:normal;text-align:center}}a:focus-visible{outline:3px solid #edb3bf;outline-offset:3px}</style><style>
